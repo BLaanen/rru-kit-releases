@@ -2,14 +2,14 @@
   "channels": {
     "canary": {
       "companion": {
-        "package": "https://github.com/BLaanen/rru-kit-releases/releases/download/v0.2.20/rru-companion-0.2.20.zip",
-        "sha384": "0bcd176ecdbd4e531ed036213663cfeffaf4f7cc17c95487efece33d560ddf9960b2e0a9adbc77a01a0e32ce2ec65711"
+        "package": "https://github.com/BLaanen/rru-kit-releases/releases/download/v0.2.21/rru-companion-0.2.21.zip",
+        "sha384": "0a258a344036c5f1b9160e4dc48c8159bb20589f3f2dff6e2fd54b4693e536c301d080c8977ad678e9acd20c7cc7ec5b"
       },
       "theme": {
-        "package": "https://github.com/BLaanen/rru-kit-releases/releases/download/v0.2.20/rru-kit-0.2.20.zip",
-        "sha384": "978b1bc554953a3b365b736362f38eec3327891e6d29a48e41746c5afcd1d111475cd81c600ea0b928712ded405076c9"
+        "package": "https://github.com/BLaanen/rru-kit-releases/releases/download/v0.2.21/rru-kit-0.2.21.zip",
+        "sha384": "0414379e1c83e75335090283809397ab7aba764830595e77c8d94a179629ab8064345fa4722738cd5728684fba5ec6a1"
       },
-      "version": "0.2.20"
+      "version": "0.2.21"
     },
     "stable": {
       "companion": {
