@@ -13,14 +13,14 @@
     },
     "stable": {
       "companion": {
-        "package": "https://github.com/BLaanen/rru-kit-releases/releases/download/v0.2.14/rru-companion-0.2.14.zip",
-        "sha384": "366558de1ad574efc3205572a82960054c1c08d297e54d4d48a2eeca185f00ffb85a4ea44e047f7f3ba60cb4ffee6b8e"
+        "package": "https://github.com/BLaanen/rru-kit-releases/releases/download/v0.2.22/rru-companion-0.2.22.zip",
+        "sha384": "7357df633095760d339051bd835dace443ab4e0e3b1427e2983728f6a4c921bacd8ddd12841992de71e67672e622ed16"
       },
       "theme": {
-        "package": "https://github.com/BLaanen/rru-kit-releases/releases/download/v0.2.14/rru-kit-0.2.14.zip",
-        "sha384": "3884d3b08e982211b64776fbfbe54f59efccf929c2a2d09141ab62d34fd612300fe13292188ad6f71b28519135802b34"
+        "package": "https://github.com/BLaanen/rru-kit-releases/releases/download/v0.2.22/rru-kit-0.2.22.zip",
+        "sha384": "c16015da8734ae7475334157ef5f1e8bf5a2d417b7fdfc524094eb06a3c5f2faeb0d1d87f85eb3871622a26541b3bb5c"
       },
-      "version": "0.2.14"
+      "version": "0.2.22"
     }
   }
 }
